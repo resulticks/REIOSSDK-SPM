@@ -758,6 +758,8 @@ extension REIOSSDK::REiosHandler {
   @objc @_Concurrency::MainActor public class func appConversionTracking()
   @objc @_Concurrency::MainActor public class func appConversionTrackingWith(dict: [Swift::String : Any]? = nil)
   @objc @_Concurrency::MainActor public class func startVisualEditor(socketUrl: Swift::String, apiKey: Swift::String)
+  @objc @_Concurrency::MainActor public class func startFieldTrackingSocket(socketUrl: Swift::String = "https://mobsoc.resu.io/", apiKey: Swift::String)
+  @objc @_Concurrency::MainActor public class func stopFieldTrackingSocket()
   @_Concurrency::MainActor public class func setScrollDepth(percentage: Swift::Int)
   @_Concurrency::MainActor @objc override dynamic public init()
   @objc deinit
@@ -883,6 +885,10 @@ extension REIOSSDK::RSInboxViewController : UIKit::UISearchBarDelegate {
   @_Concurrency::MainActor final public func showResumeJourneyPopup(onProceed: @escaping ([Swift::String : Any]) -> Swift::Void, onCancel: @escaping ([Swift::String : Any]) -> Swift::Void)
   @_Concurrency::MainActor final public func startVisualEditor(socketUrl: Swift::String, apiKey: Swift::String)
   @_Concurrency::MainActor final public func stopVisualEditor()
+  @_Concurrency::MainActor final public func startFieldTrackingSocket(socketUrl: Swift::String? = nil, apiKey: Swift::String? = nil)
+  @_Concurrency::MainActor final public func stopFieldTrackingSocket()
+  @_Concurrency::MainActor final public func startLiveDashboardSocket(socketUrl: Swift::String? = nil)
+  @_Concurrency::MainActor final public func stopLiveDashboardSocket()
   @_Concurrency::MainActor final public func handleDeepLink(_ url: Foundation::URL) -> Swift::Bool
   @_Concurrency::MainActor final public func registerDeepLinkRoute<V>(path: Swift::String, viewBuilder: @escaping () -> V) where V : SwiftUICore::View
   @_Concurrency::MainActor final public func startDeepLinkSocket(url: Swift::String, apiKey: Swift::String)

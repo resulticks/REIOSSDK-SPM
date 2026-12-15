@@ -687,6 +687,27 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "REIOSSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SocketIO",
+        "printedName": "SocketIO",
+        "declKind": "Import",
+        "moduleName": "REIOSSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "REIOSSDK"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -12598,6 +12619,27 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "REIOSSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "REIOSSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "REIOSSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SocketIO",
+        "printedName": "SocketIO",
         "declKind": "Import",
         "moduleName": "REIOSSDK"
       },
@@ -27801,6 +27843,66 @@
           },
           {
             "kind": "Function",
+            "name": "startFieldTrackingSocket",
+            "printedName": "startFieldTrackingSocket(socketUrl:apiKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@REIOSSDK@objc(cs)REiosHandler(cm)startFieldTrackingSocketWithSocketUrl:apiKey:",
+            "mangledName": "$s8REIOSSDK12REiosHandlerC24startFieldTrackingSocket9socketUrl6apiKeyySS_SStFZ",
+            "moduleName": "REIOSSDK",
+            "static": true,
+            "objc_name": "startFieldTrackingSocketWithSocketUrl:apiKey:",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "stopFieldTrackingSocket",
+            "printedName": "stopFieldTrackingSocket()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@REIOSSDK@objc(cs)REiosHandler(cm)stopFieldTrackingSocket",
+            "mangledName": "$s8REIOSSDK12REiosHandlerC23stopFieldTrackingSocketyyFZ",
+            "moduleName": "REIOSSDK",
+            "static": true,
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "setScrollDepth",
             "printedName": "setScrollDepth(percentage:)",
             "children": [
@@ -34878,6 +34980,143 @@
               "Final",
               "AccessControl",
               "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "startFieldTrackingSocket",
+            "printedName": "startFieldTrackingSocket(socketUrl:apiKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8REIOSSDK8ResulSDKC24startFieldTrackingSocket9socketUrl6apiKeyySSSg_AGtF",
+            "mangledName": "$s8REIOSSDK8ResulSDKC24startFieldTrackingSocket9socketUrl6apiKeyySSSg_AGtF",
+            "moduleName": "REIOSSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "stopFieldTrackingSocket",
+            "printedName": "stopFieldTrackingSocket()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8REIOSSDK8ResulSDKC23stopFieldTrackingSocketyyF",
+            "mangledName": "$s8REIOSSDK8ResulSDKC23stopFieldTrackingSocketyyF",
+            "moduleName": "REIOSSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "startLiveDashboardSocket",
+            "printedName": "startLiveDashboardSocket(socketUrl:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8REIOSSDK8ResulSDKC24startLiveDashboardSocket9socketUrlySSSg_tF",
+            "mangledName": "$s8REIOSSDK8ResulSDKC24startLiveDashboardSocket9socketUrlySSSg_tF",
+            "moduleName": "REIOSSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "stopLiveDashboardSocket",
+            "printedName": "stopLiveDashboardSocket()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8REIOSSDK8ResulSDKC23stopLiveDashboardSocketyyF",
+            "mangledName": "$s8REIOSSDK8ResulSDKC23stopLiveDashboardSocketyyF",
+            "moduleName": "REIOSSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -56711,6 +56950,20 @@
       "value": "\"\""
     },
     {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Core\/LiveDashboardSocketManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 844,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Core\/LiveDashboardSocketManager.swift",
+      "kind": "StringLiteral",
+      "offset": 880,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/DeepLink\/DeepLinkModels.swift",
       "kind": "StringLiteral",
       "offset": 199,
@@ -57374,6 +57627,41 @@
       "offset": 859,
       "length": 12,
       "value": "\"focus_blur\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/FieldTrackingSocketManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 854,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/FieldTrackingSocketManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 886,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/FieldTrackingSocketManager.swift",
+      "kind": "StringLiteral",
+      "offset": 921,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/FieldTrackingSocketManager.swift",
+      "kind": "StringLiteral",
+      "offset": 954,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/FieldTrackingSocketManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 994,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/ViewTreeCapturer.swift",
@@ -60575,6 +60863,13 @@
       "value": "true"
     },
     {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/PublicAPI\/REiosHandler\/REiosHandler.swift",
+      "kind": "StringLiteral",
+      "offset": 6068,
+      "length": 25,
+      "value": "\"https:\/\/mobsoc.resu.io\/\""
+    },
+    {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/PublicAPI\/REiosHandler\/REiosHandlerProtocols.swift",
       "kind": "StringLiteral",
       "offset": 1517,
@@ -62425,1449 +62720,1526 @@
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2628,
+      "offset": 2623,
+      "length": 25,
+      "value": "\"https:\/\/mobsoc.resu.io\/\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 2678,
+      "length": 22,
+      "value": "\"https:\/\/soc.resu.io\/\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 2730,
+      "length": 26,
+      "value": "\"https:\/\/mobisoc.rsut.io\/\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 2907,
+      "length": 12,
+      "value": "\"NewAppUser\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 2967,
+      "length": 26,
+      "value": "\"client-handshake-request\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 3041,
+      "length": 27,
+      "value": "\"client-handshake-response\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 3116,
+      "length": 18,
+      "value": "\"client-auth-code\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 3182,
+      "length": 22,
+      "value": "\"client-message-image\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 3252,
+      "length": 21,
+      "value": "\"client-message-data\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 3321,
+      "length": 34,
+      "value": "\"acceptance-message-from-marketer\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 3403,
+      "length": 27,
+      "value": "\"message-server-disconnect\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 3571,
       "length": 19,
       "value": "\"NOTIFICATION_LIST\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2686,
+      "offset": 3629,
       "length": 16,
       "value": "\"EVENT_TRACKING\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2741,
+      "offset": 3684,
       "length": 17,
       "value": "\"SCREEN_TRACKING\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2797,
+      "offset": 3740,
       "length": 19,
       "value": "\"CAMPAIGN_TRACKING\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2855,
+      "offset": 3798,
       "length": 16,
       "value": "\"FIELD_TRACKING\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3003,
+      "offset": 3946,
       "length": 10,
       "value": "\"rs_appId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3048,
+      "offset": 3991,
       "length": 11,
       "value": "\"rs_userId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3094,
+      "offset": 4037,
       "length": 15,
       "value": "\"rs_passportId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3144,
+      "offset": 4087,
       "length": 17,
       "value": "\"rs_userUniqueId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3196,
+      "offset": 4139,
       "length": 16,
       "value": "\"rs_deviceToken\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3247,
+      "offset": 4190,
       "length": 17,
       "value": "\"rs_mobileConfig\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3299,
+      "offset": 4242,
       "length": 16,
       "value": "\"rs_dynamicList\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3350,
+      "offset": 4293,
       "length": 23,
       "value": "\"rs_lastUpdatedDateAkv\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3408,
+      "offset": 4351,
       "length": 20,
       "value": "\"rs_lastVisitedDate\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3463,
+      "offset": 4406,
       "length": 22,
       "value": "\"rs_lastVisitedScreen\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3520,
+      "offset": 4463,
       "length": 22,
       "value": "\"rs_userRegisterParam\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3577,
+      "offset": 4520,
       "length": 20,
       "value": "\"rs_isFieldTracking\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3632,
+      "offset": 4575,
       "length": 21,
       "value": "\"rs_isUserRegistered\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3688,
+      "offset": 4631,
       "length": 14,
       "value": "\"rs_isNewUser\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3737,
+      "offset": 4680,
       "length": 17,
       "value": "\"rs_visitorCount\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3789,
+      "offset": 4732,
       "length": 10,
       "value": "\"rs_tCode\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3834,
+      "offset": 4777,
       "length": 10,
       "value": "\"rs_bCode\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3879,
+      "offset": 4822,
       "length": 8,
       "value": "\"rs_did\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3922,
+      "offset": 4865,
       "length": 13,
       "value": "\"rs_tenantId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 3970,
+      "offset": 4913,
       "length": 16,
       "value": "\"rs_deviceMapId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4021,
+      "offset": 4964,
       "length": 19,
       "value": "\"rs_dynamicBaseUrl\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4075,
+      "offset": 5018,
       "length": 24,
       "value": "\"rs_geofenceDynamicList\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4134,
+      "offset": 5077,
       "length": 23,
       "value": "\"rs_geofenceIdentifier\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4192,
+      "offset": 5135,
       "length": 26,
       "value": "\"rs_geofenceDynamicListId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4253,
+      "offset": 5196,
       "length": 17,
       "value": "\"rs_audienceData\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4305,
+      "offset": 5248,
       "length": 16,
       "value": "\"rs_dropOffData\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4356,
+      "offset": 5299,
       "length": 21,
       "value": "\"rs_previousLatitude\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4412,
+      "offset": 5355,
       "length": 22,
       "value": "\"rs_previousLongitude\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4469,
+      "offset": 5412,
       "length": 18,
       "value": "\"rs_resumeJourney\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4522,
+      "offset": 5465,
       "length": 20,
       "value": "\"rs_lastVisitedData\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4577,
+      "offset": 5520,
       "length": 20,
       "value": "\"rs_reWebDeviceData\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4632,
+      "offset": 5575,
       "length": 12,
       "value": "\"rs_webData\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4679,
+      "offset": 5622,
       "length": 22,
       "value": "\"rs_mobileFriendlyUrl\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4736,
+      "offset": 5679,
       "length": 26,
       "value": "\"rs_isNotificationClicked\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4797,
+      "offset": 5740,
       "length": 26,
       "value": "\"rs_isNotificationEnabled\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4858,
+      "offset": 5801,
       "length": 19,
       "value": "\"rs_appInstallDate\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4912,
+      "offset": 5855,
       "length": 23,
       "value": "\"rs_isShowDropOffPopup\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 4970,
+      "offset": 5913,
       "length": 22,
       "value": "\"rs_sessionStartEpoch\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5027,
+      "offset": 5970,
       "length": 22,
       "value": "\"rs_lastKnownLatitude\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5084,
+      "offset": 6027,
       "length": 23,
       "value": "\"rs_lastKnownLongitude\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5142,
+      "offset": 6085,
       "length": 18,
       "value": "\"rs_lastKnownCity\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5195,
+      "offset": 6138,
       "length": 25,
       "value": "\"rs_customEventListCache\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5255,
+      "offset": 6198,
       "length": 19,
       "value": "\"rs_lastKnownState\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5309,
+      "offset": 6252,
       "length": 20,
       "value": "\"rs_screenSessionId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5364,
+      "offset": 6307,
       "length": 27,
       "value": "\"rs_screenViewsThisSession\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5426,
+      "offset": 6369,
       "length": 20,
       "value": "\"rs_pageStartedAtMs\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5481,
+      "offset": 6424,
       "length": 23,
       "value": "\"rs_scrollDepthPercent\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5539,
+      "offset": 6482,
       "length": 22,
       "value": "\"rs_customEventCounts\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5698,
+      "offset": 6641,
       "length": 16,
       "value": "\"rs_ddl_fetched\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 5831,
+      "offset": 6774,
       "length": 16,
       "value": "\"rs_ddl_payload\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 6010,
+      "offset": 6953,
       "length": 16,
       "value": "\"rs_last_dl_key\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 6214,
+      "offset": 7157,
       "length": 19,
       "value": "\"rs_pending_dl_url\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 6327,
+      "offset": 7270,
       "length": 22,
       "value": "\"rs_pending_dl_source\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 6413,
+      "offset": 7356,
       "length": 15,
       "value": "\"rs_utm_source\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 6465,
+      "offset": 7408,
       "length": 15,
       "value": "\"rs_utm_medium\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 6517,
+      "offset": 7460,
       "length": 17,
       "value": "\"rs_utm_campaign\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 6571,
+      "offset": 7514,
       "length": 13,
       "value": "\"rs_utm_term\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 6621,
+      "offset": 7564,
       "length": 16,
       "value": "\"rs_utm_content\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 6674,
+      "offset": 7617,
       "length": 19,
       "value": "\"rs_dynamicLinkUrl\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "FloatLiteral",
-      "offset": 6996,
+      "offset": 7939,
       "length": 4,
       "value": "15.0"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 7127,
+      "offset": 8070,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "FloatLiteral",
-      "offset": 7262,
+      "offset": 8205,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "BooleanLiteral",
-      "offset": 7461,
+      "offset": 8404,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 7610,
+      "offset": 8553,
       "length": 10,
       "value": "\"deviceId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 7655,
+      "offset": 8598,
       "length": 10,
       "value": "\"deviceOs\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 7700,
+      "offset": 8643,
       "length": 17,
       "value": "\"deviceOsVersion\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 7752,
+      "offset": 8695,
       "length": 13,
       "value": "\"packageName\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 7800,
+      "offset": 8743,
       "length": 12,
       "value": "\"deviceName\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 7847,
+      "offset": 8790,
       "length": 13,
       "value": "\"deviceModel\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 7895,
+      "offset": 8838,
       "length": 12,
       "value": "\"deviceType\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 7942,
+      "offset": 8885,
       "length": 19,
       "value": "\"deviceManufacture\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 7996,
+      "offset": 8939,
       "length": 16,
       "value": "\"appVersionCode\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8047,
+      "offset": 8990,
       "length": 16,
       "value": "\"appVersionName\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8098,
+      "offset": 9041,
       "length": 13,
       "value": "\"deviceToken\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8146,
+      "offset": 9089,
       "length": 14,
       "value": "\"userUniqueId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8316,
+      "offset": 9259,
       "length": 7,
       "value": "\"email\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8362,
+      "offset": 9305,
       "length": 7,
       "value": "\"phone\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8408,
+      "offset": 9351,
       "length": 10,
       "value": "\"uniqueId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8457,
+      "offset": 9400,
       "length": 14,
       "value": "\"userUniqueId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8510,
+      "offset": 9453,
       "length": 13,
       "value": "\"deviceToken\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8562,
+      "offset": 9505,
       "length": 7,
       "value": "\"token\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8608,
+      "offset": 9551,
       "length": 6,
       "value": "\"name\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8653,
+      "offset": 9596,
       "length": 5,
       "value": "\"age\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8697,
+      "offset": 9640,
       "length": 8,
       "value": "\"gender\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8744,
+      "offset": 9687,
       "length": 5,
       "value": "\"dob\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8788,
+      "offset": 9731,
       "length": 12,
       "value": "\"profileUrl\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8839,
+      "offset": 9782,
       "length": 11,
       "value": "\"education\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8889,
+      "offset": 9832,
       "length": 10,
       "value": "\"employed\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8938,
+      "offset": 9881,
       "length": 9,
       "value": "\"married\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 8986,
+      "offset": 9929,
       "length": 6,
       "value": "\"adId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9031,
+      "offset": 9974,
       "length": 14,
       "value": "\"AdvertiserID\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9084,
+      "offset": 10027,
       "length": 13,
       "value": "\"dynamicLink\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9136,
+      "offset": 10079,
       "length": 15,
       "value": "\"universalLink\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9332,
+      "offset": 10275,
       "length": 17,
       "value": "\"APP_NEW_INSTALL\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9400,
+      "offset": 10343,
       "length": 10,
       "value": "\"APP_OPEN\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9461,
+      "offset": 10404,
       "length": 11,
       "value": "\"APP_CLOSE\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9523,
+      "offset": 10466,
       "length": 19,
       "value": "\"NOTIFICATION_OPEN\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9593,
+      "offset": 10536,
       "length": 23,
       "value": "\"NOTIFICATION_RECEIVED\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9667,
+      "offset": 10610,
       "length": 24,
       "value": "\"NOTIFICATION_DISMISSED\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9742,
+      "offset": 10685,
       "length": 27,
       "value": "\"NOTIFICATION_MAY_BE_LATER\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9820,
+      "offset": 10763,
       "length": 22,
       "value": "\"NOTIFICATION_EXPIRED\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9893,
+      "offset": 10836,
       "length": 28,
       "value": "\"NOTIFICATION_CUSTOM_ACTION\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 9972,
+      "offset": 10915,
       "length": 27,
       "value": "\"NOTIFICATION_UNSUBSCRIBED\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10050,
+      "offset": 10993,
       "length": 29,
       "value": "\"NOTIFICATION_RESUME_JOURNEY\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10233,
+      "offset": 11176,
       "length": 7,
       "value": "\"title\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10275,
+      "offset": 11218,
       "length": 10,
       "value": "\"subtitle\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10320,
+      "offset": 11263,
       "length": 6,
       "value": "\"body\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10361,
+      "offset": 11304,
       "length": 15,
       "value": "\"attachmentUrl\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10411,
+      "offset": 11354,
       "length": 11,
       "value": "\"screenUrl\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10457,
+      "offset": 11400,
       "length": 12,
       "value": "\"campaignId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10504,
+      "offset": 11447,
       "length": 14,
       "value": "\"customParams\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10553,
+      "offset": 11496,
       "length": 16,
       "value": "\"notificationId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10604,
+      "offset": 11547,
       "length": 5,
       "value": "\"ttl\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10644,
+      "offset": 11587,
       "length": 17,
       "value": "\"pushAmplifierId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10696,
+      "offset": 11639,
       "length": 7,
       "value": "\"badge\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10738,
+      "offset": 11681,
       "length": 12,
       "value": "\"readStatus\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10786,
+      "offset": 11729,
       "length": 19,
       "value": "\"mobileFriendlyUrl\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10840,
+      "offset": 11783,
       "length": 10,
       "value": "\"pushType\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10885,
+      "offset": 11828,
       "length": 4,
       "value": "\"id\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10924,
+      "offset": 11867,
       "length": 11,
       "value": "\"timestamp\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 10970,
+      "offset": 11913,
       "length": 10,
       "value": "\"isMargin\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11015,
+      "offset": 11958,
       "length": 16,
       "value": "\"isCornerRadius\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11066,
+      "offset": 12009,
       "length": 9,
       "value": "\"isFirst\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11110,
+      "offset": 12053,
       "length": 10,
       "value": "\"isSecond\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11155,
+      "offset": 12098,
       "length": 11,
       "value": "\"isContent\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11201,
+      "offset": 12144,
       "length": 12,
       "value": "\"isCarousel\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11248,
+      "offset": 12191,
       "length": 10,
       "value": "\"isCustom\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11293,
+      "offset": 12236,
       "length": 15,
       "value": "\"isCloseButton\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11343,
+      "offset": 12286,
       "length": 11,
       "value": "\"isPadding\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11389,
+      "offset": 12332,
       "length": 9,
       "value": "\"isTimer\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11433,
+      "offset": 12376,
       "length": 10,
       "value": "\"timerTTL\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11478,
+      "offset": 12421,
       "length": 11,
       "value": "\"timerText\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11524,
+      "offset": 12467,
       "length": 9,
       "value": "\"timerBg\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11568,
+      "offset": 12511,
       "length": 16,
       "value": "\"contentBgColor\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11619,
+      "offset": 12562,
       "length": 12,
       "value": "\"titleColor\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11666,
+      "offset": 12609,
       "length": 11,
       "value": "\"bodyColor\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11712,
+      "offset": 12655,
       "length": 13,
       "value": "\"bannerStyle\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11760,
+      "offset": 12703,
       "length": 15,
       "value": "\"customActions\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11810,
+      "offset": 12753,
       "length": 18,
       "value": "\"navigationScreen\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11863,
+      "offset": 12806,
       "length": 14,
       "value": "\"fragmentName\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11912,
+      "offset": 12855,
       "length": 10,
       "value": "\"category\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 11957,
+      "offset": 12900,
       "length": 14,
       "value": "\"categoryName\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12006,
+      "offset": 12949,
       "length": 7,
       "value": "\"sound\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12048,
+      "offset": 12991,
       "length": 12,
       "value": "\"badgeCount\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12095,
+      "offset": 13038,
       "length": 15,
       "value": "\"textAlignment\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12145,
+      "offset": 13088,
       "length": 9,
       "value": "\"overlay\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12189,
+      "offset": 13132,
       "length": 14,
       "value": "\"templateData\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12238,
+      "offset": 13181,
       "length": 14,
       "value": "\"templateType\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12287,
+      "offset": 13230,
       "length": 12,
       "value": "\"statusText\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12334,
+      "offset": 13277,
       "length": 10,
       "value": "\"progress\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12379,
+      "offset": 13322,
       "length": 13,
       "value": "\"progressMax\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12427,
+      "offset": 13370,
       "length": 5,
       "value": "\"eta\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12467,
+      "offset": 13410,
       "length": 8,
       "value": "\"isMeta\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12510,
+      "offset": 13453,
       "length": 6,
       "value": "\"meta\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12551,
+      "offset": 13494,
       "length": 10,
       "value": "\"metadata\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12739,
+      "offset": 13682,
       "length": 6,
       "value": "\"call\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12768,
+      "offset": 13711,
       "length": 8,
       "value": "\"weburl\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12799,
+      "offset": 13742,
       "length": 5,
       "value": "\"url\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12827,
+      "offset": 13770,
       "length": 7,
       "value": "\"share\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12857,
+      "offset": 13800,
       "length": 11,
       "value": "\"smartlink\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12891,
+      "offset": 13834,
       "length": 10,
       "value": "\"deeplink\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12924,
+      "offset": 13867,
       "length": 9,
       "value": "\"dismiss\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 12956,
+      "offset": 13899,
       "length": 12,
       "value": "\"maybelater\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 13100,
+      "offset": 14043,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 13132,
+      "offset": 14075,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 13164,
+      "offset": 14107,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 13196,
+      "offset": 14139,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 13228,
+      "offset": 14171,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 13260,
+      "offset": 14203,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 13292,
+      "offset": 14235,
       "length": 2,
       "value": "55"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13405,
+      "offset": 14348,
       "length": 17,
       "value": "\"D9ENR3JNZS657NP\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13457,
+      "offset": 14400,
       "length": 14,
       "value": "\"HMAC_SHA256:\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13506,
+      "offset": 14449,
       "length": 7,
       "value": "\"Token\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13549,
+      "offset": 14492,
       "length": 14,
       "value": "\"Content-Type\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13599,
+      "offset": 14542,
       "length": 16,
       "value": "\"AcceptLanguage\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13651,
+      "offset": 14594,
       "length": 12,
       "value": "\"User-Agent\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13699,
+      "offset": 14642,
       "length": 14,
       "value": "\"isEncryption\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13749,
+      "offset": 14692,
       "length": 12,
       "value": "\"deviceType\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13797,
+      "offset": 14740,
       "length": 10,
       "value": "\"deviceOs\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13843,
+      "offset": 14786,
       "length": 18,
       "value": "\"application\/json\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13947,
+      "offset": 14890,
       "length": 6,
       "value": "\"name\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 13997,
+      "offset": 14940,
       "length": 8,
       "value": "\"reason\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14049,
+      "offset": 14992,
       "length": 13,
       "value": "\"description\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14106,
+      "offset": 15049,
       "length": 26,
       "value": "\"callStackReturnAddresses\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14176,
+      "offset": 15119,
       "length": 18,
       "value": "\"callStackSymbols\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14238,
+      "offset": 15181,
       "length": 11,
       "value": "\"crashText\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14293,
+      "offset": 15236,
       "length": 10,
       "value": "\"appCrash\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14385,
+      "offset": 15328,
       "length": 7,
       "value": "\"appId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14427,
+      "offset": 15370,
       "length": 11,
       "value": "\"sessionId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14473,
+      "offset": 15416,
       "length": 11,
       "value": "\"eventName\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14519,
+      "offset": 15462,
       "length": 11,
       "value": "\"timeStamp\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14565,
+      "offset": 15508,
       "length": 8,
       "value": "\"events\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14608,
+      "offset": 15551,
       "length": 12,
       "value": "\"screenName\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14655,
+      "offset": 15598,
       "length": 10,
       "value": "\"screenId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14700,
+      "offset": 15643,
       "length": 11,
       "value": "\"startTime\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14746,
+      "offset": 15689,
       "length": 9,
       "value": "\"endTime\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14790,
+      "offset": 15733,
       "length": 15,
       "value": "\"subScreenName\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14840,
+      "offset": 15783,
       "length": 12,
       "value": "\"campaignId\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14887,
+      "offset": 15830,
       "length": 14,
       "value": "\"fieldCapture\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14936,
+      "offset": 15879,
       "length": 18,
       "value": "\"brandFormCapture\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 14989,
+      "offset": 15932,
       "length": 11,
       "value": "\"crashText\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Utils\/SDKConstants.swift",
       "kind": "StringLiteral",
-      "offset": 15035,
+      "offset": 15978,
       "length": 12,
       "value": "\"sdkVersion\""
     },

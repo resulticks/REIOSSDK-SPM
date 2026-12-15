@@ -523,6 +523,8 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, copy) NSString * _Nonnull drop
 + (void)appConversionTracking;
 + (void)appConversionTrackingWithDict:(NSDictionary<NSString *, id> * _Nullable)dict;
 + (void)startVisualEditorWithSocketUrl:(NSString * _Nonnull)socketUrl apiKey:(NSString * _Nonnull)apiKey;
++ (void)startFieldTrackingSocketWithSocketUrl:(NSString * _Nonnull)socketUrl apiKey:(NSString * _Nonnull)apiKey;
++ (void)stopFieldTrackingSocket;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
