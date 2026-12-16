@@ -673,13 +673,6 @@
       },
       {
         "kind": "Import",
-        "name": "SocketIO",
-        "printedName": "SocketIO",
-        "declKind": "Import",
-        "moduleName": "REIOSSDK"
-      },
-      {
-        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -689,13 +682,6 @@
         "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "REIOSSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "SocketIO",
-        "printedName": "SocketIO",
         "declKind": "Import",
         "moduleName": "REIOSSDK"
       },
@@ -12638,13 +12624,6 @@
       },
       {
         "kind": "Import",
-        "name": "SocketIO",
-        "printedName": "SocketIO",
-        "declKind": "Import",
-        "moduleName": "REIOSSDK"
-      },
-      {
-        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -12682,13 +12661,6 @@
         "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "REIOSSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "SocketIO",
-        "printedName": "SocketIO",
         "declKind": "Import",
         "moduleName": "REIOSSDK"
       },
@@ -13809,6 +13781,13 @@
         "kind": "Import",
         "name": "CommonCrypto",
         "printedName": "CommonCrypto",
+        "declKind": "Import",
+        "moduleName": "REIOSSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "REIOSSDK"
       },
@@ -56938,28 +56917,28 @@
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Core\/DeepLinkSocketManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 408,
+      "offset": 355,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Core\/DeepLinkSocketManager.swift",
       "kind": "StringLiteral",
-      "offset": 449,
+      "offset": 396,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Core\/LiveDashboardSocketManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 844,
+      "offset": 791,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Core\/LiveDashboardSocketManager.swift",
       "kind": "StringLiteral",
-      "offset": 880,
+      "offset": 827,
       "length": 2,
       "value": "\"\""
     },
@@ -57631,35 +57610,35 @@
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/FieldTrackingSocketManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 854,
+      "offset": 801,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/FieldTrackingSocketManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 886,
+      "offset": 833,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/FieldTrackingSocketManager.swift",
       "kind": "StringLiteral",
-      "offset": 921,
+      "offset": 868,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/FieldTrackingSocketManager.swift",
       "kind": "StringLiteral",
-      "offset": 954,
+      "offset": 901,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/FieldTrackingSocketManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 994,
+      "offset": 941,
       "length": 5,
       "value": "false"
     },
@@ -57701,28 +57680,28 @@
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/VisualEditorManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 427,
+      "offset": 374,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/VisualEditorManager.swift",
       "kind": "StringLiteral",
-      "offset": 466,
+      "offset": 413,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/VisualEditorManager.swift",
       "kind": "StringLiteral",
-      "offset": 592,
+      "offset": 539,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/FieldTrack\/Editor\/VisualEditorManager.swift",
       "kind": "StringLiteral",
-      "offset": 5822,
+      "offset": 5148,
       "length": 2,
       "value": "\"\""
     },
@@ -58033,6 +58012,76 @@
       "offset": 238,
       "length": 28,
       "value": "\"abcdefghijklmnopqrstuvwxyz\""
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Network\/REIOSSocketClient.swift",
+      "kind": "Dictionary",
+      "offset": 699,
+      "length": 12,
+      "value": "[(\"EIO\", \"4\")]"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Network\/REIOSSocketClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 739,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Network\/REIOSSocketClient.swift",
+      "kind": "IntegerLiteral",
+      "offset": 777,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Network\/REIOSSocketClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 800,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Network\/REIOSSocketClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2007,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Network\/REIOSSocketClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2048,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Network\/REIOSSocketClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2087,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Network\/REIOSSocketClient.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2135,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Network\/REIOSSocketClient.swift",
+      "kind": "Dictionary",
+      "offset": 2199,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Network\/REIOSSocketClient.swift",
+      "kind": "Dictionary",
+      "offset": 2286,
+      "length": 3,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/logeshwarm\/Documents\/Logeshwar\/2.iOS\/1. iOS Apps\/1.iOSSDK\/Revamp\/TechiOSSDK\/SDK\/Sources\/REIOSSDK\/Notifications\/CarouselItemModel.swift",
